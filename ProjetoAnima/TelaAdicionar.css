@@ -37,7 +37,7 @@
   height: 846px;
 }
 
-.adicionar .div {
+.adicionar .retangulo-opcoes {
   position: absolute;
   top: 0;
   left: 0;
@@ -269,6 +269,22 @@
   border: 0.5px solid;
   border-color: #b8b3b3;
   box-shadow: 3px 3px 2px #00000040;
+}
+#tabela-produtos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: "Inter", sans-serif;
+}
+#tabela-produtos th,
+#tabela-produtos td {
+  border: 1px solid #000;
+  padding: 10px;
+  text-align: left;
+  font-size: 18px;
+}
+#tabela-produtos th {
+  font-weight: bold;
 }
 
 .adicionar .text-wrapper-18 {

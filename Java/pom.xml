@@ -6,11 +6,11 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.5.7</version>
+		<version>3.5.8</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>Java</groupId>
-	<artifactId>Java</artifactId>
+	<groupId>br.com.SystemPEG</groupId>
+	<artifactId>SystemPEG</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>SystemPEG</name>
 	<description>Projeto SystemPEG</description>
@@ -63,13 +63,11 @@
 		<dependency>
   			<groupId>org.hibernate.validator</groupId>
   			<artifactId>hibernate-validator</artifactId>
-  			<version>8.0.3.Final</version>
 		</dependency>
 		
 		<dependency>
   			<groupId>org.mariadb.jdbc</groupId>
-  			<artifactId>mariadb-java-client</artifactId>
-  			<version>3.1.4</version> <!-- ou versão mais recente -->
+  			<artifactId>mariadb-java-client</artifactId> <!-- ou versão mais recente -->
 		</dependency>
 
 
